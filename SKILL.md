@@ -15,7 +15,8 @@ metadata:
     - wallet
     - marketing
     - security
-    related_skills: []
+    related_skills:
+    - hermes-tweet
 ---
 # web3marketing
 
@@ -109,6 +110,19 @@ Workflow:
 
 Reference: `references/landing-audit.md`.
 
+### `/web3m x-research`
+Use Hermes Tweet for X/Twitter signal research, launch monitoring, or an
+approved account action.
+
+Workflow:
+1. Clarify the account, keywords, competitors, project stage, and desired output.
+2. Use `tweet_explore` before choosing an endpoint.
+3. Use `tweet_read` for public search, replies, profiles, trends, or monitoring context.
+4. Summarize the exact action and payload before any `tweet_action` call.
+5. Keep account actions disabled unless the user explicitly approves the workflow.
+
+Reference: `references/hermes-tweet-x-workflow.md`.
+
 ### `/web3m community`
 Design or audit community strategy.
 
@@ -155,5 +169,4 @@ Before final answer, verify:
 - every suggested channel has a reason
 - funnel has clear CTA points
 - risky Web3 mechanics are marked as optional, not default
-
 
