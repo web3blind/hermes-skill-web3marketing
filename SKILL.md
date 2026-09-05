@@ -112,6 +112,10 @@ Reference: `references/landing-audit.md`.
 ### `/web3m community`
 Design or audit community strategy.
 
+For a builder contribution announcement, inspect server rules and channel purposes before drafting. Prefer a dedicated contributions/showcase/builders channel; keep technical support channels for support unless invited otherwise. If the established format is a link to a substantive public post, prepare that post first and obtain the required publication approval. Do not duplicate announcements across channels or interpret a drafting request as permission to post.
+
+When positioning depends on a token model, first verify allocation, vesting, unlocks, liquidity, FDV, utility, and insider control from sources. Connect those findings to GTM rather than treating marketing claims as tokenomics evidence.
+
 Workflow:
 1. Define what community is for: support, research, product feedback, governance, liquidity, social identity, education, advocacy.
 2. Identify first ideal members.
